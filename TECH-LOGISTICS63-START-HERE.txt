@@ -1,8 +1,0 @@
-﻿TECH LOGISTICS63 TMS - START HERE
-=================================
-1. Open index.html with VS Code Live Server to run the app.
-2. To turn on online login and owner approval email, copy .env.example to .env, add your Supabase URL and anon key, run: npm install, npm run build.
-3. Run both SQL files in Supabase SQL Editor: supabase/migrations/20261217000001_email_approval.sql and supabase/migrations/20261218000001_owner_only_admin.sql (or supabase/schema.sql on a new project).
-4. Deploy the Edge Function: npx supabase functions deploy access-approval --no-verify-jwt
-   and set its secrets: RESEND_API_KEY, OWNER_EMAIL, APP_URL, MAIL_FROM.
-5. Owner email: dispatcher@techlogistics63.com

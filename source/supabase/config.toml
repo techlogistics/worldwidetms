@@ -1,8 +1,0 @@
-# Supabase CLI config for the email approval Edge Function.
-# Gmail approval links must open without a Supabase login token, so JWT verification
-# at the gateway is off. The function verifies the signed-in user itself for POST notify,
-# and verifies the one-time approval token for GET decide.
-project_id = "tech-logistics63"
-
-[functions.access-approval]
-verify_jwt = false
