@@ -1,0 +1,16 @@
+{
+  "name": "TECH LOGISTICS63 — TMS",
+  "short_name": "TL63 TMS",
+  "description": "Transportation management: loads, dispatch, carriers, drivers, documents and accounting.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#060A14",
+  "theme_color": "#060A14",
+  "icons": [
+    { "src": "./pwa-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./pwa-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./pwa-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
